@@ -1,0 +1,67 @@
+ * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+ }
+ .Thead{
+    background-color:#d9d9d9;
+    width: 100%;
+    height: 100px;
+    display:flex;
+    justify-content: space-between;
+
+ }
+ .bode{
+    background-color:#eeeeee;
+    width: 100px;
+    height: 25px;
+    border-radius: 10px;
+    margin-left: 31px;
+    margin-top: 54px;
+    margin-top: 50px;
+}
+.Tmedum{
+    display: flex;
+    gap: 5px;
+
+}
+.box1{
+    background-color:#eeeeee;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    margin-top: 50px;
+}
+.cc1{
+ width: 100%;
+ height: 300px;
+ background-color:white;
+ display: flex;
+justify-content: center;
+}
+.cc2{
+  flex-direction: column;
+gap: 10px;
+}
+.dot{
+
+background-color:#dddddd;
+    width: 400px;
+    height: 50px;
+    border-radius: 8px;
+    margin-left: 25px;
+    margin-top: 40px;
+}
+.right{
+    width: 250px;
+    height: 235px;
+    background-color: #dddddd;
+    border-radius: 10px;
+     margin-top: 40px;
+     margin-left: 15px;
+}
+footer div{
+    background-color:#dddddd;
+    width: 100%;
+    height: 180px;
+}
